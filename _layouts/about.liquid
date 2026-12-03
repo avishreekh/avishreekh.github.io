@@ -2,21 +2,21 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header">
-    <h1 class="post-title">
+  <h1 class="sr-only">
       {% if site.title == 'blank' %}
         <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
         {{ site.last_name }}
       {% else %}
         {{ site.title }}
       {% endif %}
-    </h1>
-    <p class="desc">{{ page.subtitle }}</p>
-  </header>
+  </h1>
+  {% if page.subtitle %}<p class="desc">{{ page.subtitle }}</p>{% endif %}
 
   <article>
+    <div class="row about-intro" id="about">
     {% if page.profile %}
-      <div class="profile float-{% if page.profile.align == 'left' %}left{% else %}right{% endif %}">
+      <div class="col-sm-4">
+      <div class="profile w-100">
         {% if page.profile.image %}
           {% assign profile_image_path = page.profile.image | prepend: 'assets/img/' %}
           {% if page.profile.image_circular %}
@@ -50,15 +50,19 @@ layout: default
           </div>
         {% endif %}
       </div>
+      </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <div class="{% if page.profile %}col-sm-8{% else %}col-sm-12{% endif %}">
+      <div class="clearfix text-justify">{{ content }}</div>
+    </div>
+    </div>
 
     <!-- News -->
     {% if page.news and site.announcements and site.announcements.enabled %}
       <hr>
       <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+        <a href="{{ '/news/' | relative_url }}" style="color: inherit">News</a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
@@ -66,7 +70,7 @@ layout: default
     <!-- Latest posts -->
     {% if site.latest_posts and site.latest_posts.enabled %}
       <h2>
-        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">latest posts</a>
+        <a href="{{ '/blog/' | relative_url }}" style="color: inherit">Latest posts</a>
       </h2>
       {% include latest_posts.liquid %}
     {% endif %}
@@ -74,11 +78,16 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <hr>
-      <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">publications</a>
+      <h2 class="publication-section-title" id="preprints">Preprints and workshops</h2>
+      {% include preprints_workshops.liquid %}
+      <hr>
+      <h2 class="publication-section-title" id="publications">
+        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">Publications</a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
+
+    {% include teaching_service.liquid %}
 
     <!-- Social -->
     {% if page.social %}

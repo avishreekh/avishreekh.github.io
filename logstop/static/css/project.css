@@ -1,0 +1,326 @@
+/* LogSTOP adaptation of the Nerfies website template, CC BY-SA 4.0.
+   Original template: https://nerfies.github.io/ */
+
+:root {
+  --font-family: "Noto Sans", "Roboto", Arial, sans-serif;
+  --ink: #000;
+  --muted: #000;
+  --line: #e5e5e5;
+  --paper: #f5f5f5;
+}
+
+html {
+  scroll-padding-top: 24px;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.75;
+  color: #000;
+}
+
+main {
+  max-width: 1120px;
+  padding: 0 28px;
+}
+
+a {
+  color: #1684bc;
+}
+
+a:hover {
+  color: #12668f;
+}
+
+.publication-hero.hero {
+  padding: 0;
+  text-align: center;
+}
+
+.publication-hero .hero-body {
+  padding: 4rem 0 1.75rem;
+}
+
+.publication-hero .publication-title {
+  max-width: 1060px;
+  margin: 0 auto 1.75rem;
+  font-family: "Google Sans", "Roboto", Arial, sans-serif;
+  font-size: 3rem;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  text-wrap: balance;
+  color: #000;
+}
+
+.publication-hero .publication-authors,
+.publication-hero .publication-affiliations {
+  font-family: "Google Sans", "Roboto", Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 400;
+  line-height: 1.8;
+  color: #000;
+}
+
+.publication-hero .publication-authors {
+  margin-bottom: 0.65rem;
+}
+
+.publication-authors sup,
+.publication-affiliations sup {
+  font-size: 0.7em;
+}
+
+.publication-affiliations {
+  margin-bottom: 0.75rem;
+}
+
+.publication-hero .publication-venue {
+  width: auto;
+  margin: 0;
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #000;
+}
+
+.publication-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1.5rem;
+}
+
+.publication-links .link-block {
+  display: inline-flex;
+}
+
+.publication-links .button {
+  margin: 0;
+  padding: 0.5rem 1.125rem;
+  height: auto;
+  min-height: 2.6rem;
+  font-family: "Google Sans", "Roboto", Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.publication-links .button .icon {
+  margin-right: 0.4rem;
+  font-size: 1rem;
+}
+
+.academic-section.section {
+  padding: 3rem 0;
+  border-top: 0;
+}
+
+.academic-section > h2,
+.academic-section .section-title,
+.academic-section #abstract-title {
+  margin: 0 0 1.5rem;
+  font-family: "Google Sans", "Roboto", Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.4px;
+  text-align: center;
+  color: #000;
+}
+
+#abstract.academic-section {
+  padding-top: 2rem;
+}
+
+#abstract p {
+  max-width: 832px;
+  margin: 0 auto;
+  font-size: 1rem;
+  line-height: 1.8;
+  text-align: justify;
+}
+
+.video-section .container {
+  max-width: 960px;
+}
+
+.publication-video {
+  background: #fff;
+  box-shadow: 0 0 0 1px #e5e5e5;
+}
+
+.publication-video video {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: #fff;
+  object-fit: contain;
+}
+
+.video-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.5rem;
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+  color: #000;
+}
+
+.academic-section .section-lead {
+  max-width: 832px;
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.academic-section .tldr-subsection > h3 {
+  font-family: "Google Sans", "Roboto", Arial, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.query-cycle {
+  border-color: #e2e2e2;
+  background: #f5f5f5;
+}
+
+.query-cycle-count,
+.video-credit,
+.scene-interval,
+.scene-score small,
+.scene-score .scene-decision,
+.local-property-settings,
+.property-selector-summary,
+.result-details,
+.note,
+.chart-caption {
+  font-size: 0.875rem;
+}
+
+.video-card,
+.matching-result,
+.property-example,
+.query-panel,
+.measured,
+.qm-benchmark {
+  box-shadow: none;
+}
+
+.video-card .detector-player,
+.panda-retrieval-video > .detector-player {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.property-card {
+  background: #fff;
+}
+
+.property-card[aria-pressed="true"] {
+  background: #f5f8f8;
+}
+
+.property-example {
+  background: #f8f8f8;
+}
+
+.property-example p {
+  font-size: 1rem;
+}
+
+.academic-section pre {
+  max-width: 960px;
+  margin-right: auto;
+  margin-left: auto;
+  border: 0;
+  border-radius: 0;
+  background: #f5f5f5;
+}
+
+#citation .note {
+  text-align: center;
+}
+
+.academic-footer.footer {
+  margin-top: 2rem;
+  padding: 3rem 1.5rem;
+  border-top: 0;
+  background: #fafafa;
+  color: #000;
+  font-size: 0.875rem;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.academic-footer p {
+  margin: 0.5rem 0;
+}
+
+@media (max-width: 750px) {
+  main {
+    padding: 0 20px;
+  }
+
+  .publication-hero .hero-body {
+    padding-top: 2.75rem;
+  }
+
+  .publication-hero .publication-title {
+    font-size: 2.25rem;
+    letter-spacing: -1px;
+  }
+
+  .publication-hero .publication-authors,
+  .publication-hero .publication-affiliations {
+    font-size: 1.125rem;
+  }
+
+  .academic-section.section {
+    padding: 2.25rem 0;
+  }
+
+  .academic-section .tldr-subsection > h3 {
+    font-size: 1.3rem;
+  }
+
+  .property-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .property-selector-summary {
+    font-size: 0.875rem;
+  }
+
+  .property-selector-title {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 440px) {
+  main {
+    padding: 0 16px;
+  }
+
+  .publication-hero .publication-title {
+    font-size: 2rem;
+  }
+
+  .publication-links {
+    gap: 0.5rem;
+  }
+
+  .publication-links .button {
+    padding: 0.45rem 0.9rem;
+  }
+
+  .property-grid {
+    grid-template-columns: 1fr;
+  }
+}

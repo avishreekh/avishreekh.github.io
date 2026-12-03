@@ -1,0 +1,15 @@
+/* The Google Sans and Noto Sans faces used by the Nerfies template. */
+@font-face {
+  font-family: 'Google Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../webfonts/google-sans-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Noto Sans';
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url('../webfonts/noto-sans-latin.woff2') format('woff2');
+}

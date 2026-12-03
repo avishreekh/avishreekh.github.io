@@ -1,0 +1,10 @@
+Red panda favicon
+
+Artwork: Red Panda by revzack (Openclipart).
+Source: https://commons.wikimedia.org/wiki/File:Red_panda.svg
+Original: https://openclipart.org/detail/336061/red-panda
+License: CC0 1.0 Universal Public Domain Dedication
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The original SVG was rasterized into a transparent 32 x 32 PNG and
+16 x 16, 32 x 32, and 48 x 48 ICO images for use as the website favicon.

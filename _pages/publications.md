@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: publications
+title: Publications
 description_old: <sup>*</sup>Equal contribution
 description: 
 nav: false
@@ -14,8 +14,9 @@ nav_order: 2
 
 {% include bib_search.liquid %}
 
-<div class="publications">
+<h2 class="publication-section-title">Preprints and workshops</h2>
+{% include preprints_workshops.liquid %}
 
-{% bibliography %}
-
-</div>
+<hr>
+<h2 class="publication-section-title">Publications</h2>
+{% include selected_papers.liquid %}
